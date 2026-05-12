@@ -20,7 +20,7 @@ if(empty($_POST['alamat'])){
     echo "<p>Alamat tidak boleh kosong</p>";
     exit();
 }
-    $sql = "INSERT INTO tamu(nama, no_ktp, no_hp, alamat) VALUE ('$_POST[nama]','$_POST[ktp]', '$_POST[nomor]', '$_POST[alamat]')";
+    $sql = "INSERT INTO tamu(, no_ktp, no_hp, alamat) VALUE ('$_POST[nama]','$_POST[ktp]', '$_POST[nomor]', '$_POST[alamat]')";
 
 if (mysqli_query($conn, $sql)){
     header("Refresh:3;url=index.php");
